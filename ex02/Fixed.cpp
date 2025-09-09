@@ -3,17 +3,16 @@
 
 // Default constructor
 Fixed::Fixed() : _value(0) {
-    std::cout << "Default constructor called" << std::endl;
+
 }
 
 // Copy constructor
 Fixed::Fixed(const Fixed& other) : _value(other._value) {
-    std::cout << "Copy constructor called" << std::endl;
+
 }
 
 // Copy assignment operator
 Fixed& Fixed::operator=(const Fixed& other) {
-    std::cout << "Copy assignment operator called" << std::endl;
     if (this != &other)
         _value = other._value;
     return *this;
@@ -21,7 +20,6 @@ Fixed& Fixed::operator=(const Fixed& other) {
 
 // Destructor
 Fixed::~Fixed() {
-    std::cout << "Destructor called" << std::endl;
 }
 
 int Fixed::getRawBits(void) const {
@@ -33,12 +31,10 @@ void Fixed::setRawBits(int const raw) {
 }
 
 Fixed::Fixed(int value) {
-    std::cout << "Int constructor called" << std::endl;
     _value = value << _fractionalBits;
 }
 
 Fixed::Fixed(float value) {
-    std::cout << "Float constructor called" << std::endl;
     _value = roundf(value * (1 << _fractionalBits));
 }
 

@@ -3,10 +3,10 @@ SRC = main.cpp Fixed.cpp
 HDR = Fixed.hpp
 
 all:
-    clang++ -Wall -Wextra -Werror $(SRC) -o $(NAME)
+	clang++ -Wall -Wextra -Werror $(SRC) -o $(NAME)
 
 clean:
-    rm -f $(NAME)
+	rm -f $(NAME)
 
 fclean: clean
 	rm -f $(NAME)
